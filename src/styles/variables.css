@@ -1,0 +1,72 @@
+:root {
+  /* Primary Colors */
+  --primary-purple: #31135D;
+  --primary-purple-hover: #9DA9E8;
+  --primary-purple-pressed: #6C7FEB;
+  --primary-contrast: #FFFFFF;
+  --surface: #8C97C7;
+
+  /* Text Colors */
+  --heading-color: #000000;
+  --text-color: #4D4D4D;
+  --secondary-text: #424242;
+
+  /* Status Tag Colors */
+  --status-accepted-bg: #D1FAE5;
+  --status-accepted-text: #065F46;
+  --status-pending-bg: #FEF3C7;
+  --status-pending-text: #924026;
+  --status-cancelled-bg: #FEE2E2;
+  --status-cancelled-text: #991B1B;
+
+  /* Border Colors */
+  --card-border: #E5E7EB;
+  --separator: #969696;
+
+  /* Background Colors */
+  --page-bg: #F5F5F5;
+  --card-bg: #FFFFFF;
+  --footer-bg: #31135D;
+  --action-buttons-bg: #F7F8F9;
+
+  /* Button Colors */
+  --btn-primary-bg: #31135D;
+  --btn-primary-text: #FFFFFF;
+  --btn-secondary-bg: #6B7280;
+  --btn-secondary-text: #FFFFFF;
+  --btn-danger-bg: transparent;
+  --btn-danger-text: #DC2626;
+  --btn-danger-border: #DC2626;
+  --btn-success-bg: #10B981;
+  --btn-success-text: #FFFFFF;
+
+  /* Fonts */
+  --font-inter: 'Inter', sans-serif;
+  --font-open-sans: 'Open Sans', sans-serif;
+  --font-lato: 'Lato', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+
+  /* Border Radius */
+  --radius-sm: 5px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-modal: 0 4px 20px rgba(0, 0, 0, 0.15);
+  --shadow-dropdown: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+  /* Z-indexes */
+  --z-header: 100;
+  --z-dropdown: 200;
+  --z-modal-backdrop: 300;
+  --z-modal: 400;
+}

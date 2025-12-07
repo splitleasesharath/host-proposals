@@ -1,0 +1,43 @@
+.proposal-grid-container {
+  padding: var(--spacing-md) 0;
+}
+
+.proposal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.complementary-schedules {
+  margin-top: var(--spacing-xl);
+  text-align: center;
+  font-family: var(--font-lato);
+  font-size: 14px;
+  color: var(--secondary-text);
+  cursor: pointer;
+}
+
+.complementary-schedules:hover {
+  color: var(--primary-purple);
+}
+
+.complementary-schedules strong {
+  font-weight: 700;
+}
+
+.complementary-schedules em {
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .proposal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .proposal-grid {
+    grid-template-columns: 1fr;
+  }
+}

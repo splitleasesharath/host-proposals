@@ -1,0 +1,148 @@
+.proposal-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-md);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.proposal-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+/* Header */
+.proposal-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  position: relative;
+}
+
+.delete-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: var(--status-cancelled-text);
+  color: white;
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.delete-button:hover {
+  background-color: #b91c1c;
+}
+
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-family: var(--font-inter);
+  font-weight: 400;
+}
+
+.status-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.guest-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-left: auto;
+}
+
+/* Body */
+.proposal-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.proposal-title {
+  font-family: var(--font-open-sans);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--heading-color);
+  margin: 0;
+}
+
+.listing-description {
+  font-size: 14px;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.schedule-text {
+  font-size: 13px;
+  color: var(--secondary-text);
+  margin: var(--spacing-xs) 0;
+}
+
+/* Details Section */
+.proposal-card-details {
+  background-color: #F9FAFB;
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  margin-top: auto;
+}
+
+.detail-row {
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.detail-row strong {
+  font-weight: 700;
+  color: var(--heading-color);
+}
+
+.detail-row.pricing {
+  display: flex;
+  gap: var(--spacing-sm);
+  align-items: center;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: var(--secondary-text);
+  font-size: 13px;
+}
+
+.current-price {
+  font-weight: 600;
+  color: var(--heading-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .proposal-card {
+    padding: var(--spacing-sm);
+  }
+
+  .proposal-title {
+    font-size: 14px;
+  }
+
+  .listing-description,
+  .schedule-text {
+    font-size: 12px;
+  }
+}

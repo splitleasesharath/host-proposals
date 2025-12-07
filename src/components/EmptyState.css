@@ -1,0 +1,60 @@
+.empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-xxl) var(--spacing-lg);
+  min-height: 400px;
+}
+
+.empty-state-content {
+  text-align: center;
+  max-width: 400px;
+}
+
+.empty-state-icon {
+  margin-bottom: var(--spacing-lg);
+}
+
+.empty-state-icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.empty-state-title {
+  font-family: var(--font-inter);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--text-color);
+  margin: 0 0 var(--spacing-md) 0;
+  line-height: 1.25;
+}
+
+.empty-state-subtitle {
+  font-family: var(--font-inter);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--text-color);
+  margin: 0 0 var(--spacing-lg) 0;
+  line-height: 1.25;
+}
+
+.empty-state-button {
+  background-color: var(--primary-purple);
+  color: var(--primary-contrast);
+  font-family: var(--font-inter);
+  font-size: 20px;
+  font-weight: 500;
+  padding: var(--spacing-md) var(--spacing-xl);
+  border: none;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.empty-state-button:hover {
+  background-color: var(--primary-purple-hover);
+}
+
+.empty-state-button:active {
+  background-color: var(--primary-purple-pressed);
+}

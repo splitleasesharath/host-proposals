@@ -1,0 +1,54 @@
+.day-indicator {
+  display: flex;
+  gap: 3px;
+}
+
+.day-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #E5E7EB;
+  border-radius: 2px;
+}
+
+.day-box.active {
+  background-color: var(--primary-purple);
+}
+
+/* Small size (cards) */
+.day-indicator--small .day-box {
+  width: 24px;
+  height: 8px;
+}
+
+/* Medium size (modal header) */
+.day-indicator--medium .day-box {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.day-indicator--medium .day-box.active {
+  color: white;
+}
+
+/* Large size */
+.day-indicator--large .day-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.day-indicator--large .day-box.active {
+  color: white;
+}
+
+.day-label {
+  user-select: none;
+}
