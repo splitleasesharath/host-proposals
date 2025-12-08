@@ -46,11 +46,6 @@ export function ProposalCard({ proposal, onClick, onDelete }: ProposalCardProps)
     <div className="proposal-card" onClick={() => onClick(proposal)}>
       {/* Header with status and avatar */}
       <div className="proposal-card-header">
-        {isCancelled && onDelete && (
-          <button className="delete-button" onClick={handleDelete}>
-            Delete
-          </button>
-        )}
         <div
           className="status-tag"
           style={{
@@ -76,11 +71,18 @@ export function ProposalCard({ proposal, onClick, onDelete }: ProposalCardProps)
           )}
           <span>{statusInfo.text}</span>
         </div>
-        <img
-          src={proposal.guest.avatar || `https://ui-avatars.com/api/?name=${guestName}&background=random&size=40`}
-          alt={guestName || 'Guest'}
-          className="guest-avatar"
-        />
+        <div className="avatar-container">
+          {isCancelled && onDelete && (
+            <button className="delete-button" onClick={handleDelete}>
+              Delete
+            </button>
+          )}
+          <img
+            src={proposal.guest.avatar || `https://ui-avatars.com/api/?name=${guestName}&background=random&size=40`}
+            alt={guestName || 'Guest'}
+            className="guest-avatar"
+          />
+        </div>
       </div>
 
       {/* Card Body */}

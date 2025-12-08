@@ -23,10 +23,15 @@
   position: relative;
 }
 
+.avatar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
 .delete-button {
-  position: absolute;
-  top: 0;
-  right: 0;
   background-color: var(--status-cancelled-text);
   color: white;
   padding: 4px 12px;
@@ -36,6 +41,7 @@
   border: none;
   cursor: pointer;
   transition: background-color 0.2s ease;
+  white-space: nowrap;
 }
 
 .delete-button:hover {
@@ -63,7 +69,6 @@
   height: 32px;
   border-radius: 50%;
   object-fit: cover;
-  margin-left: auto;
 }
 
 /* Body */
