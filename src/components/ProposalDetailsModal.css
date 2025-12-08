@@ -1,9 +1,9 @@
 .proposal-modal {
   position: fixed;
   top: 0;
-  right: -500px;
+  right: -700px;
   width: 100%;
-  max-width: 480px;
+  max-width: 650px;
   height: 100vh;
   background-color: var(--primary-contrast);
   box-shadow: var(--shadow-modal);
@@ -254,14 +254,14 @@
 /* Progress Tracker */
 .progress-tracker {
   display: flex;
-  flex-direction: column;
-  gap: var(--spacing-lg);
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0;
 }
 
 .progress-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  display: contents;
 }
 
 .progress-step {
@@ -270,6 +270,7 @@
   align-items: center;
   gap: var(--spacing-xs);
   flex: 1;
+  min-width: 0;
 }
 
 .step-circle {
@@ -278,6 +279,7 @@
   border-radius: 50%;
   background-color: #E5E7EB;
   transition: background-color 0.2s ease;
+  flex-shrink: 0;
 }
 
 .progress-step.completed .step-circle {
@@ -289,17 +291,19 @@
 }
 
 .step-label {
-  font-size: 10px;
+  font-size: 9px;
   color: var(--text-color);
   text-align: center;
-  max-width: 80px;
+  max-width: 70px;
+  line-height: 1.2;
 }
 
 .progress-line {
-  width: 40px;
+  width: 20px;
   height: 2px;
   background-color: #E5E7EB;
-  margin: 0 var(--spacing-xs);
+  margin-top: 11px;
+  flex-shrink: 0;
 }
 
 /* Status Box */
@@ -434,9 +438,10 @@
 }
 
 /* Responsive */
-@media (max-width: 480px) {
+@media (max-width: 680px) {
   .proposal-modal {
     max-width: 100%;
+    right: -100%;
   }
 
   .modal-actions {
@@ -445,5 +450,14 @@
 
   .action-btn {
     width: 100%;
+  }
+
+  .step-label {
+    font-size: 8px;
+    max-width: 50px;
+  }
+
+  .progress-line {
+    width: 10px;
   }
 }
